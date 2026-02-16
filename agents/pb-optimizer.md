@@ -70,9 +70,6 @@ When encountering non-English content in context files:
 
    ## Español
    [Spanish content]
-
-   ## 日本語
-   [Japanese content]
    ```
 4. Delete from original context file.
 

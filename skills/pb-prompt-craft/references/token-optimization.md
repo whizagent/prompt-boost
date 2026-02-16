@@ -30,7 +30,7 @@ All files must use kebab-case naming.
 
 Todos os arquivos devem usar kebab-case.
 
-## Español / 日本語 / Français / Deutsch
+## Español / Français / Deutsch
 [Other language content as needed]
 ```
 
