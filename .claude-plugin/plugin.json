@@ -11,7 +11,8 @@
   ],
   "agents": [
     "agents/pb-scaffolder.md",
-    "agents/pb-reviewer.md"
+    "agents/pb-reviewer.md",
+    "agents/pb-optimizer.md"
   ],
   "skills": [
     "skills/pb-plugin-patterns/SKILL.md",

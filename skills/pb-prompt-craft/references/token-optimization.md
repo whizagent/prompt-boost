@@ -1,5 +1,29 @@
 # Token Optimization Techniques
 
+## Technique 0: Eliminate Bilingual Content (CRITICAL)
+
+Non-English content in prompt files is the #1 token waste. LLMs process English most efficiently.
+
+**Before (bilingual, 180 tokens):**
+```
+## 规则
+
+所有文件必须使用 kebab-case 命名。
+
+## Rules
+
+All files must use kebab-case naming.
+```
+
+**After (English only, 12 tokens):**
+```
+All files must use kebab-case naming.
+```
+
+**Savings: 93%**
+
+**Never keep "both versions for reference". Delete non-English content entirely.**
+
 ## Technique 1: Remove Filler Words
 
 Before (38 tokens):
@@ -133,3 +157,15 @@ Savings: 53%
 Estimate tokens: `word_count * 1.3` for English text. For code blocks, use `character_count / 4`.
 
 Always-loaded cost = CLAUDE.md tokens + sum of all SKILL.md description field tokens.
+
+## Automated Optimization
+
+Use `/pb-optimize --apply` to automatically:
+
+1. Delete all non-English content (highest priority).
+2. Remove filler words and meta-commentary.
+3. Compress prose to bullets/tables.
+4. Move oversized content to `references/`.
+5. Deduplicate rules across components.
+
+The `pb-optimizer` agent executes these transforms while preserving functional meaning.

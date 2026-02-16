@@ -46,12 +46,13 @@ plugin-name/
 - `/pb-init [name]` — Scaffold a new plugin project with full directory structure.
 - `/pb-add <type> <name>` — Add a command, agent, or skill component to existing plugin.
 - `/pb-lint [path]` — Validate plugin structure, naming, language, and token budget.
-- `/pb-optimize [path]` — Analyze token usage and suggest optimizations.
+- `/pb-optimize [path] [--apply]` — Analyze token usage. Use `--apply` to auto-optimize.
 
 ## Agents
 
 - `pb-scaffolder` — File generation specialist. Creates plugin files from templates.
-- `pb-reviewer` — Read-only validation specialist. Checks structure and prompt quality.
+- `pb-reviewer` — Read-only validation. Checks structure and token violations.
+- `pb-optimizer` — Token optimization. Rewrites prompts for maximum efficiency.
 
 ## Skills
 
