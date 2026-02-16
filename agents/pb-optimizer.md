@@ -50,7 +50,7 @@ For each file, apply these transforms:
 | "The file should be created in Y" | "Create file in Y" | ~50% |
 | "Note: You must Z" | "Z" | ~60% |
 | "This is important because..." | (delete) | 100% |
-| Chinese/Portuguese section | Move to README.md | 100% from context |
+| Non-English content | Move to README.md | 100% from context |
 | 3 paragraphs of rules | Bullet list | ~40% |
 | Prose schema description | JSON code block | ~40% |
 
@@ -60,13 +60,19 @@ When encountering non-English content in context files:
 
 1. Extract the content (preserve original language).
 2. Find or create README.md in plugin root.
-3. Add to appropriate section:
+3. Add to appropriate section by language:
    ```markdown
-   ## 中文说明
+   ## 中文
    [Chinese content]
 
    ## Português
    [Portuguese content]
+
+   ## Español
+   [Spanish content]
+
+   ## 日本語
+   [Japanese content]
    ```
 4. Delete from original context file.
 

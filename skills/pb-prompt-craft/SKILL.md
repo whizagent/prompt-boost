@@ -47,7 +47,7 @@ README.md is the designated location for all multilingual documentation.
 | "Note: You must Y" | "Y" | 60% |
 | Paragraph of rules | Bullet list | 40% |
 | Prose schema | JSON block | 40% |
-| Chinese/Portuguese section | Move to README.md | 100% from context |
+| Non-English content | Move to README.md | 100% from context |
 
 ## Progressive Disclosure
 

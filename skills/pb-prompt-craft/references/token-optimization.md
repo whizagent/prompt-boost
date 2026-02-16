@@ -1,6 +1,6 @@
 # Token Optimization Techniques
 
-## Technique 0: Relocate Bilingual Content (CRITICAL)
+## Technique 0: Relocate Multilingual Content (CRITICAL)
 
 Non-English content in prompt files is the #1 token waste. Move it to README.md, not delete.
 
@@ -10,9 +10,9 @@ Non-English content in prompt files is the #1 token waste. Move it to README.md,
 
 所有文件必须使用 kebab-case 命名。
 
-## Rules
+## Regras
 
-All files must use kebab-case naming.
+Todos os arquivos devem usar kebab-case.
 ```
 
 **After SKILL.md (12 tokens):**
@@ -20,20 +20,23 @@ All files must use kebab-case naming.
 All files must use kebab-case naming.
 ```
 
-**After README.md (added section):**
+**After README.md (added sections):**
 ```markdown
-## 中文说明
+## 中文
 
 所有文件必须使用 kebab-case 命名。
 
-## English
+## Português
 
-All files must use kebab-case naming.
+Todos os arquivos devem usar kebab-case.
+
+## Español / 日本語 / Français / Deutsch
+[Other language content as needed]
 ```
 
 **Context savings: 93%** (content moved to on-demand README)
 
-**Rule: Move non-English content to README.md. README is the designated multilingual location.**
+**Rule: Move ALL non-English content to README.md. README is the designated multilingual location for any language (zh, pt, es, ja, fr, de, etc.).**
 
 ## Technique 1: Remove Filler Words
 
