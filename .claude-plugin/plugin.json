@@ -1,6 +1,6 @@
 {
   "name": "prompt-boost",
-  "version": "1.0.0",
+  "version": "0.1.0",
   "description": "Claude Code plugin development toolkit — scaffold, validate, and optimize plugins with token-efficient prompts",
   "author": "prompt-boost",
   "commands": [
