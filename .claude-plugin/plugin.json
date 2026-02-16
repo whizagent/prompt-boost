@@ -2,20 +2,24 @@
   "name": "prompt-boost",
   "version": "0.1.0",
   "description": "Claude Code plugin development toolkit — scaffold, validate, and optimize plugins with token-efficient prompts",
-  "author": "prompt-boost",
+  "author": {
+    "name": "whizagent"
+  },
+  "repository": "https://github.com/whizagent/prompt-boost",
+  "license": "MIT",
   "commands": [
-    "commands/pb-init.md",
-    "commands/pb-add.md",
-    "commands/pb-lint.md",
-    "commands/pb-optimize.md"
+    "./commands/pb-init.md",
+    "./commands/pb-add.md",
+    "./commands/pb-lint.md",
+    "./commands/pb-optimize.md"
   ],
   "agents": [
-    "agents/pb-scaffolder.md",
-    "agents/pb-reviewer.md",
-    "agents/pb-optimizer.md"
+    "./agents/pb-scaffolder.md",
+    "./agents/pb-reviewer.md",
+    "./agents/pb-optimizer.md"
   ],
   "skills": [
-    "skills/pb-plugin-patterns/SKILL.md",
-    "skills/pb-prompt-craft/SKILL.md"
+    "./skills/pb-plugin-patterns",
+    "./skills/pb-prompt-craft"
   ]
 }
