@@ -1,10 +1,10 @@
 # Token Optimization Techniques
 
-## Technique 0: Eliminate Bilingual Content (CRITICAL)
+## Technique 0: Relocate Bilingual Content (CRITICAL)
 
-Non-English content in prompt files is the #1 token waste. LLMs process English most efficiently.
+Non-English content in prompt files is the #1 token waste. Move it to README.md, not delete.
 
-**Before (bilingual, 180 tokens):**
+**Before (in SKILL.md, 180 tokens):**
 ```
 ## 规则
 
@@ -15,14 +15,25 @@ Non-English content in prompt files is the #1 token waste. LLMs process English 
 All files must use kebab-case naming.
 ```
 
-**After (English only, 12 tokens):**
+**After SKILL.md (12 tokens):**
 ```
 All files must use kebab-case naming.
 ```
 
-**Savings: 93%**
+**After README.md (added section):**
+```markdown
+## 中文说明
 
-**Never keep "both versions for reference". Delete non-English content entirely.**
+所有文件必须使用 kebab-case 命名。
+
+## English
+
+All files must use kebab-case naming.
+```
+
+**Context savings: 93%** (content moved to on-demand README)
+
+**Rule: Move non-English content to README.md. README is the designated multilingual location.**
 
 ## Technique 1: Remove Filler Words
 

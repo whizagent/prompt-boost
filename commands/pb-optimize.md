@@ -42,7 +42,7 @@ Analyze token usage and optionally apply optimizations to plugin prompt files.
 
 | Priority | Issue | Action |
 |----------|-------|--------|
-| 1 | Non-English content | Delete immediately |
+| 1 | Non-English content | Move to README.md |
 | 2 | Over token budget | Move to references/ |
 | 3 | Duplicated rules | Remove from components, keep in CLAUDE.md |
 | 4 | Filler/meta-commentary | Rewrite concisely |
@@ -66,12 +66,13 @@ Run with --apply to fix automatically.
 
 ```
 Optimizing skills/foo/SKILL.md...
-- Removed Chinese section (lines 45-78): -420 tokens
+- Moved Chinese section to README.md (lines 45-78): -420 tokens from context
 - Compressed prose to bullets: -180 tokens
 - Moved examples to references/: -250 tokens
 Before: 2340 | After: 1490 | Saved: 850 tokens (36%)
 
-Total saved: 1240 tokens (28%)
+README.md updated with multilingual content.
+Total context saved: 1240 tokens (28%)
 ```
 
 ## Error Handling
